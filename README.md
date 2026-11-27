@@ -4,16 +4,16 @@ A high-performance clinic management system designed for outpatient clinics and 
 
 ---
 
-## 🌟 Key Features
+##  Key Features
 
-### 👤 Patient Portal
+###  Patient Portal
 - **Current-Month Calendar Booking**: Interactive month calendar restricted strictly to the current calendar month; automatically disables past dates and doctors' off-days.
 - **Consultation Shift Ranges**: Flexible shift-range booking (e.g., `09:00 AM - 12:00 PM`, `04:00 PM - 06:00 PM`) instead of rigid time slots.
 - **First-Come, First-Served Digital Queue**: Automatic generation of queue token numbers (`Token #1`, `Token #2`, etc.) upon booking with real-time status tracking.
 - **Visit History & Records**: Instant access to previous clinical consultations, diagnoses, and digital prescriptions.
 - **Optimistic Cancellation**: Instant UI feedback when cancelling booked appointments.
 
-### 🩺 Doctor Portal
+###  Doctor Portal
 - **Session-Gated Consultations**: Gated clinical sessions that can only be activated on scheduled consulting dates when the shift start time has arrived.
 - **Strict Queue-Order Serving**: Ensures fair order—doctors must attend, complete, or cancel the current patient before moving to the next token in the queue.
 - **Compulsory Clinical Documentation**: Enforces mandatory entry of **Diagnosis** and **Advice/Notes** before an appointment can be finalized. Medications with dosages, frequencies, and durations are optional.
@@ -21,7 +21,7 @@ A high-performance clinic management system designed for outpatient clinics and 
 - **Customizable Shift Slots**: Doctors can configure up to 3 daily shift time ranges in their profile settings.
 - **Consultation History**: Filter past appointments by month and relevant dates.
 
-### 🛡️ Admin Portal
+###  Admin Portal
 - **Real-Time Clinical Sessions Overview**: Monitor active and upcoming sessions across all clinic doctors, including the patient currently in consultation.
 - **Session Cancellation & Patient Relocation**: Ability to cancel a session (e.g. for doctor emergency leave) and automatically relocate all affected appointments to another date and shift slot in the month.
 - **Doctor Leave / Date Blackout**: Temporarily block or re-enable appointment bookings for any doctor on specific dates.
@@ -29,7 +29,7 @@ A high-performance clinic management system designed for outpatient clinics and 
 
 ---
 
-## 🏗️ Architecture & Tech Stack
+##  Architecture & Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -44,7 +44,7 @@ A high-performance clinic management system designed for outpatient clinics and 
 
 ---
 
-## ⚡ Performance Optimizations
+##  Performance Optimizations
 
 Built strictly to guarantee responsiveness and smooth rendering on physical devices:
 - **Hermes JS Engine**: Reduced app startup time and lower memory footprint.
@@ -56,7 +56,7 @@ Built strictly to guarantee responsiveness and smooth rendering on physical devi
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Node.js (v18+)
@@ -121,7 +121,7 @@ npx react-native run-android
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 Clinic-App/
