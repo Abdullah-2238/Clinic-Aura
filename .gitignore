@@ -1,0 +1,34 @@
+# Dependency directories
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+*/.env
+.env.local
+.env.*.local
+
+# Build outputs & caches
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Android build outputs & local config
+frontend/ClinicApp/android/.gradle/
+frontend/ClinicApp/android/app/build/
+frontend/ClinicApp/android/local.properties
+*.keystore
+!debug.keystore
+
+# React Native temporary files
+frontend/ClinicApp/.bundle/
+frontend/ClinicApp/android/app/src/main/assets/index.android.bundle
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
